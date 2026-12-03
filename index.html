@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090d16">
+  <title>Naveen Karthick S. — Cybersecurity Portfolio</title>
+  <meta name="description" content="Naveen Karthick S. — Cybersecurity graduate focused on SOC operations, VAPT, SIEM monitoring, web/API security and network security.">
+  <meta property="og:title" content="Naveen Karthick S. — Cybersecurity Portfolio">
+  <meta property="og:description" content="Cybersecurity graduate focused on SOC operations, VAPT, SIEM monitoring, web/API security and network security.">
+  <meta property="og:type" content="profile">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Naveen Karthick S.",
+    "jobTitle":"Cybersecurity Graduate",
+    "email":"nkarthick976@gmail.com",
+    "address":{"@type":"PostalAddress","addressLocality":"Coimbatore","addressRegion":"Tamil Nadu","addressCountry":"IN"},
+    "sameAs":["https://github.com/NaveenS2125","https://linkedin.com/in/naveen-karthi-6b3654268"]
+  }
+  </script>
+  <style>
+    :root{
+      color-scheme:dark;
+      --bg:#090d16;
+      --bg-soft:#0d1421;
+      --panel:#111b2a;
+      --panel-2:#142033;
+      --text:#f2f6fc;
+      --muted:#9aa9bc;
+      --muted-2:#6f8097;
+      --line:rgba(164,190,220,.14);
+      --line-strong:rgba(164,190,220,.24);
+      --cyan:#68e1f2;
+      --blue:#6e91ff;
+      --violet:#a18bff;
+      --green:#81dfbb;
+      --amber:#f4ca72;
+      --shadow:0 24px 80px rgba(0,0,0,.34);
+      --radius:24px;
+      --max:1180px;
+      --nav-h:78px;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 24px);background:var(--bg)}
+    body{margin:0;background:var(--bg);color:var(--text);font:15px/1.75 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 80% 0%,rgba(65,105,205,.15),transparent 35%),radial-gradient(ellipse at 5% 38%,rgba(52,180,198,.07),transparent 28%),linear-gradient(180deg,#090d16 0%,#0b1220 52%,#090d16 100%)}
+    body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.12;background-image:linear-gradient(rgba(150,180,220,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(150,180,220,.08) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 82%)}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    img,svg{max-width:100%}
+    ::selection{background:rgba(104,225,242,.28);color:#fff}
+    :focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:8px}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+    .skip-link{position:absolute;left:-9999px;top:10px;padding:10px 14px;background:var(--cyan);color:#07111b;border-radius:10px;z-index:999}
+    .skip-link:focus{left:12px}
+    .mono,.eyebrow,.section-kicker,.meta-label,.project-number,.mini-label{font-family:"DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+    .eyebrow,.section-kicker{font-size:11px;color:var(--cyan);font-weight:500}
+    .section{padding:112px 0;position:relative}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:42px}
+    .section-kicker{margin:0 0 12px}
+    h1,h2,h3,h4,p{margin-top:0}
+    h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.12;letter-spacing:-.045em}
+    h2.section-title{font-size:clamp(34px,5vw,56px);font-weight:600;margin:0}
+    .section-desc{max-width:54ch;color:var(--muted);margin:0 0 4px;font-size:14px}
+    .muted{color:var(--muted)}
+    .small{font-size:13px;color:var(--muted)}
+    .accent{color:var(--cyan)}
+    .surface{background:linear-gradient(145deg,rgba(20,32,51,.92),rgba(13,21,34,.92));border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .surface-soft{background:rgba(15,24,39,.72);border:1px solid var(--line);border-radius:20px}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border:1px solid var(--line-strong);border-radius:999px;background:rgba(11,18,30,.62);font:11px "DM Mono",monospace;letter-spacing:.04em;color:#c3d0df}
+    .pill-dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 14px rgba(129,223,187,.7)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 18px;border:1px solid var(--line-strong);border-radius:12px;background:rgba(17,27,42,.8);color:var(--text);font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;transition:transform .25s,border-color .25s,background .25s,box-shadow .25s;cursor:pointer}
+    .btn:hover{transform:translateY(-3px);border-color:rgba(104,225,242,.6);box-shadow:0 14px 34px rgba(0,0,0,.22)}
+    .btn-primary{color:#06121c;border-color:transparent;background:linear-gradient(110deg,var(--cyan),#8caeff);box-shadow:0 10px 28px rgba(76,177,219,.15)}
+    .btn-primary:hover{background:linear-gradient(110deg,#90f0f7,#a9bcff);box-shadow:0 16px 38px rgba(76,177,219,.22)}
+    .btn svg{width:15px;height:15px;flex:none}
+
+    /* Navigation */
+    .site-header{position:sticky;top:0;z-index:100;padding-top:env(safe-area-inset-top,0px);background:rgba(9,13,22,.78);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-bottom:1px solid rgba(164,190,220,.1)}
+    .nav{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:inline-flex;align-items:center;gap:10px;font:700 17px "Space Grotesk",sans-serif;letter-spacing:-.03em;white-space:nowrap}
+    .brand-mark{display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(104,225,242,.4);border-radius:11px;color:var(--cyan);font:600 12px "DM Mono",monospace;background:linear-gradient(145deg,rgba(104,225,242,.12),rgba(110,145,255,.08));box-shadow:inset 0 0 20px rgba(104,225,242,.05)}
+    .brand span:last-child{color:#eaf2fc}.brand em{font-style:normal;color:var(--cyan)}
+    .nav-links{display:flex;align-items:center;gap:3px;list-style:none;margin:0;padding:0}
+    .nav-links a{display:block;padding:10px 11px;border-radius:9px;color:#94a3b8;font-size:12px;font-weight:600;transition:color .2s,background .2s}
+    .nav-links a:hover,.nav-links a.active{color:var(--text);background:rgba(255,255,255,.045)}
+    .nav-actions{display:flex;align-items:center;gap:10px}
+    .nav-resume{min-height:40px;padding-inline:14px;font-size:10px}
+    .menu-toggle{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:11px;background:var(--panel);color:var(--text);cursor:pointer}
+
+    /* Hero */
+    .hero{min-height:calc(100svh - var(--nav-h));padding:92px 0 84px;display:flex;align-items:center;position:relative;overflow:hidden}
+    .hero::before{content:"";position:absolute;width:580px;height:580px;right:-210px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(90,125,255,.18),rgba(46,181,200,.05) 38%,transparent 68%);filter:blur(8px);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(340px,.88fr);gap:72px;align-items:center;position:relative}
+    .hero-kicker{display:inline-flex;align-items:center;gap:10px;margin-bottom:25px}
+    .hero-kicker::before{content:"";width:30px;height:1px;background:var(--cyan)}
+    .hero h1{max-width:800px;font-size:clamp(50px,7vw,88px);font-weight:600;line-height:.99;letter-spacing:-.075em;margin:0 0 22px}
+    .hero h1 span{display:block;color:transparent;background:linear-gradient(105deg,#eff7ff 8%,#8de7f0 45%,#8ba4ff 90%);background-clip:text;-webkit-background-clip:text}
+    .hero-role{font:500 12px "DM Mono",monospace;letter-spacing:.09em;text-transform:uppercase;color:#bac8d9;margin:0 0 22px}
+    .hero-copy{max-width:62ch;font-size:16px;line-height:1.9;color:var(--muted);margin:0 0 30px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:27px}
+    .social-row{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+    .social-row a{font-size:12px;color:#a9b8ca;display:inline-flex;align-items:center;gap:8px;transition:color .2s}
+    .social-row a:hover{color:var(--cyan)}
+    .social-row svg{width:15px;height:15px}
+    .hero-aside{position:relative;min-height:470px;display:grid;place-items:center;isolation:isolate}
+    .hero-orbit{position:absolute;width:min(100%,460px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(119,162,214,.17);background:radial-gradient(circle at 50% 50%,rgba(75,117,181,.13),rgba(13,21,35,.1) 42%,transparent 70%);transform:perspective(800px) rotateX(62deg) rotateZ(-22deg);box-shadow:0 0 90px rgba(67,122,197,.08),inset 0 0 70px rgba(104,225,242,.04)}
+    .hero-orbit::before,.hero-orbit::after{content:"";position:absolute;inset:12%;border:1px solid rgba(104,225,242,.24);border-radius:50%;transform:rotate(48deg) scaleX(.72)}
+    .hero-orbit::after{inset:24%;border-color:rgba(145,151,255,.3);transform:rotate(-45deg) scaleX(.78)}
+    .core-card{position:relative;z-index:2;width:min(100%,350px);padding:24px;border:1px solid rgba(151,190,230,.23);border-radius:24px;background:linear-gradient(145deg,rgba(25,41,64,.92),rgba(9,17,29,.96));box-shadow:0 32px 90px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.08);transform:perspective(1000px) rotateY(-8deg) rotateX(4deg);animation:float-card 7s ease-in-out infinite}
+    .core-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)}
+    .core-top b{font:500 10px "DM Mono",monospace;letter-spacing:.12em;color:#dce9f7}
+    .live-mark{display:inline-flex;align-items:center;gap:7px;font:10px "DM Mono",monospace;color:var(--green)}
+    .live-mark::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 12px rgba(129,223,187,.8)}
+    .core-art{height:190px;display:grid;place-items:center;position:relative;overflow:hidden}
+    .core-grid{position:absolute;inset:0;opacity:.45;background:linear-gradient(rgba(104,225,242,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(104,225,242,.08) 1px,transparent 1px);background-size:24px 24px;mask-image:radial-gradient(ellipse,black,transparent 72%)}
+    .shield-wrap{width:112px;height:132px;display:grid;place-items:center;position:relative;filter:drop-shadow(0 0 25px rgba(104,225,242,.2))}
+    .shield-wrap::before,.shield-wrap::after{content:"";position:absolute;inset:-24px;border:1px solid rgba(104,225,242,.22);border-radius:48%;transform:rotate(35deg) scaleX(.75);animation:orbit 13s linear infinite}
+    .shield-wrap::after{inset:-12px;border-color:rgba(145,151,255,.35);transform:rotate(-35deg) scaleX(.78);animation-direction:reverse;animation-duration:17s}
+    .shield-wrap svg{width:88px;height:102px;position:relative;z-index:1}
+    .core-bottom{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .core-stat{padding:12px;border-radius:13px;background:rgba(255,255,255,.035);border:1px solid rgba(164,190,220,.1)}
+    .core-stat small{display:block;color:var(--muted-2);font:9px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px}
+    .core-stat strong{font:600 13px "Space Grotesk",sans-serif;color:#eaf5ff}
+    .float-chip{position:absolute;z-index:3;padding:11px 14px;border:1px solid rgba(151,190,230,.18);border-radius:13px;background:rgba(14,24,40,.9);box-shadow:0 16px 40px rgba(0,0,0,.25);font:10px "DM Mono",monospace;color:#c5d6e8;backdrop-filter:blur(12px)}
+    .float-chip span{display:block;color:var(--cyan);font-size:9px;margin-bottom:3px}
+    .chip-one{top:66px;left:0}.chip-two{right:-8px;bottom:74px}
+    .hero-foot{display:flex;gap:26px;flex-wrap:wrap;margin-top:47px;padding-top:20px;border-top:1px solid var(--line)}
+    .hero-foot div{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:11px}
+    .hero-foot b{color:var(--text);font:600 12px "Space Grotesk",sans-serif}
+    @keyframes float-card{0%,100%{transform:perspective(1000px) rotateY(-8deg) rotateX(4deg) translateY(0)}50%{transform:perspective(1000px) rotateY(-5deg) rotateX(2deg) translateY(-10px)}}
+    @keyframes orbit{to{transform:rotate(395deg) scaleX(.75)}}
+
+    /* About */
+    .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:65px;align-items:start}
+    .about-copy{font-size:15px;line-height:1.95;color:var(--muted)}
+    .about-copy p{margin:0 0 18px}
+    .about-callout{margin-top:28px;padding:20px 22px;border-left:2px solid var(--cyan);background:linear-gradient(90deg,rgba(104,225,242,.08),transparent);border-radius:0 14px 14px 0;color:#c7d5e5;font-size:14px}
+    .about-grid-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .fact-card{padding:21px;min-height:140px;position:relative;overflow:hidden}
+    .fact-card::after{content:"";position:absolute;width:100px;height:100px;right:-50px;bottom:-58px;border-radius:50%;background:rgba(104,225,242,.08);filter:blur(4px)}
+    .fact-index{font:10px "DM Mono",monospace;color:var(--cyan);margin-bottom:22px;display:block}
+    .fact-card b{display:block;font:600 15px "Space Grotesk",sans-serif;margin-bottom:6px}
+    .fact-card span:last-child{font-size:12px;color:var(--muted)}
+
+    /* Experience */
+    .timeline{position:relative;display:grid;gap:18px}
+    .timeline::before{content:"";position:absolute;left:21px;top:18px;bottom:28px;width:1px;background:linear-gradient(var(--cyan),rgba(110,145,255,.3),transparent)}
+    .timeline-item{display:grid;grid-template-columns:44px minmax(0,1fr);gap:20px;position:relative}
+    .timeline-node{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:#101d2d;border:1px solid rgba(104,225,242,.28);color:var(--cyan);font:11px "DM Mono",monospace;z-index:1}
+    .timeline-card{padding:28px 30px}
+    .timeline-top{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;flex-wrap:wrap;margin-bottom:14px}
+    .timeline-card h3{font-size:23px;margin:8px 0 6px}
+    .timeline-place{font-size:12px;color:var(--muted)}
+    .timeline-date{font:10px "DM Mono",monospace;color:var(--cyan);padding:8px 10px;border:1px solid rgba(104,225,242,.2);border-radius:8px;background:rgba(104,225,242,.05)}
+    .timeline-intro{color:var(--muted);font-size:14px;max-width:82ch;margin:0 0 20px}
+    .experience-columns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .experience-sub{padding:19px 20px;border:1px solid var(--line);border-radius:16px;background:rgba(5,12,22,.2)}
+    .experience-sub h4{font-size:14px;letter-spacing:-.02em;margin:0 0 12px;color:#e4eef9}
+    .clean-list{padding-left:18px;margin:0;color:var(--muted);font-size:13px;line-height:1.85}
+    .clean-list li{padding-left:3px;margin:0 0 5px}
+    .training-card{border-style:dashed;border-color:rgba(244,202,114,.27)}
+    .training-label{color:var(--amber)!important;border-color:rgba(244,202,114,.25)!important;background:rgba(244,202,114,.06)!important}
+
+    /* Projects */
+    .project-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+    .project-card{grid-column:span 6;min-height:360px;position:relative;overflow:hidden;padding:29px;display:flex;flex-direction:column;transform-style:preserve-3d;transition:border-color .3s,box-shadow .3s,transform .3s}
+    .project-card.featured{grid-column:span 7;min-height:420px}
+    .project-card.secondary{grid-column:span 5;min-height:420px}
+    .project-card:hover{border-color:rgba(104,225,242,.45);box-shadow:0 30px 80px rgba(0,0,0,.35),0 0 40px rgba(104,225,242,.055)}
+    .project-card::before{content:"";position:absolute;inset:0;opacity:0;background:radial-gradient(circle at var(--mx,70%) var(--my,20%),rgba(104,225,242,.12),transparent 44%);transition:opacity .3s;pointer-events:none}
+    .project-card:hover::before{opacity:1}
+    .project-card>*{position:relative;z-index:1}
+    .project-card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:40px}
+    .project-number{font-size:10px;color:var(--muted-2)}
+    .project-domain{font:10px "DM Mono",monospace;color:var(--cyan);letter-spacing:.08em;text-transform:uppercase}
+    .project-card h3{font-size:clamp(23px,2.4vw,31px);max-width:650px;margin:0 0 14px}
+    .project-card p{max-width:64ch;font-size:13px;color:var(--muted);margin:0 0 21px;line-height:1.85}
+    .project-metric{display:flex;align-items:center;gap:10px;margin:2px 0 20px;padding:13px 14px;border-radius:12px;background:rgba(4,12,22,.38);border:1px solid var(--line);width:fit-content}
+    .project-metric strong{font:600 22px "Space Grotesk",sans-serif;color:var(--text)}
+    .project-metric span{font-size:11px;color:var(--muted)}
+    .tag-list{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 24px}
+    .tag-list span{padding:6px 9px;border:1px solid var(--line);border-radius:7px;background:rgba(5,13,24,.45);color:#aebed0;font:10px "DM Mono",monospace}
+    .project-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:auto}
+    .project-actions .btn{min-height:42px;padding:0 13px;font-size:10px}
+    .project-glow{position:absolute;width:230px;height:230px;right:-85px;top:70px;border-radius:50%;background:radial-gradient(circle,rgba(76,164,208,.12),transparent 68%);pointer-events:none}
+    .additional-project{margin-top:25px;padding:25px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .additional-project h3{font-size:20px;margin:6px 0}
+    .additional-project p{font-size:13px;color:var(--muted);margin:0;max-width:72ch}
+
+    /* Case studies */
+    #case{display:none;padding:74px 0 110px;min-height:65vh}
+    body.case #case{display:block}
+    body.case main>section:not(#case){display:none!important}
+    .case-back{display:inline-flex;align-items:center;gap:9px;font:11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--cyan);margin:0 0 38px}
+    .case-hero{padding:40px 0 45px;border-bottom:1px solid var(--line);margin-bottom:28px}
+    .case-hero h1{font-size:clamp(35px,6vw,68px);max-width:950px;margin:12px 0 17px;letter-spacing:-.06em}
+    .case-hero p{max-width:72ch;color:var(--muted);font-size:15px}
+    .case-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .case-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .case-panel{padding:25px}
+    .case-panel.full{grid-column:1/-1}
+    .case-panel h3{font-size:17px;margin:0 0 17px}
+    .case-panel p{font-size:13px;color:var(--muted)}
+    .case-list{padding-left:19px;margin:0;color:var(--muted);font-size:13px;line-height:1.9}
+    .case-list li{padding-left:3px;margin-bottom:5px}
+    .case-tags{display:flex;flex-wrap:wrap;gap:7px}
+    .case-tags span{font:10px "DM Mono",monospace;color:#c6d5e5;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:rgba(5,12,22,.35)}
+    .steps{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;list-style:none;padding:0;margin:0;counter-reset:step}
+    .steps li{counter-increment:step;display:flex;gap:12px;align-items:flex-start;padding:14px;border:1px solid var(--line);border-radius:12px;background:rgba(5,12,22,.3);font-size:12px;color:var(--muted)}
+    .steps li::before{content:counter(step,decimal-leading-zero);font:11px "DM Mono",monospace;color:var(--cyan);padding-top:2px}
+    .result-box{padding:17px;border:1px solid rgba(104,225,242,.18);background:rgba(104,225,242,.045);border-radius:14px}
+    .result-box strong{font:600 26px "Space Grotesk",sans-serif;display:block;margin-bottom:4px}
+    .result-box span{font-size:12px;color:var(--muted)}
+    .lab-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+    .lab-node{min-height:100px;display:flex;flex-direction:column;justify-content:center;padding:15px;border:1px solid var(--line);border-radius:13px;background:rgba(5,12,22,.34);text-align:center}
+    .lab-node b{font:600 12px "Space Grotesk",sans-serif;margin-bottom:5px}
+    .lab-node span{font-size:10px;color:var(--muted)}
+    .case-caveat{padding:13px 15px;border-left:2px solid var(--amber);background:rgba(244,202,114,.05);color:#c5b998;font-size:12px;border-radius:0 10px 10px 0;margin-top:16px}
+
+    /* Skills */
+    .skill-legend{display:flex;flex-wrap:wrap;gap:17px;margin:0 0 24px;color:var(--muted);font-size:11px}
+    .legend-item{display:inline-flex;align-items:center;gap:8px}
+    .legend-dot{width:8px;height:8px;border-radius:50%;background:var(--cyan)}
+    .legend-dot.practised{background:var(--blue)}
+    .legend-dot.familiar{background:transparent;border:1px solid #91a2b8}
+    .skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .skill-card{padding:24px}
+    .skill-card h3{font-size:17px;margin:0 0 18px}
+    .skill-tags{display:flex;flex-wrap:wrap;gap:8px}
+    .skill-tag{display:inline-flex;align-items:center;gap:7px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:rgba(4,11,20,.35);font-size:11px;color:#c2cfde}
+    .skill-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--skill-color)}
+    .skill-tag.used{--skill-color:var(--cyan)}
+    .skill-tag.practised{--skill-color:var(--blue)}
+    .skill-tag.familiar{--skill-color:#91a2b8}
+    .skill-tag small{font:9px "DM Mono",monospace;color:var(--muted-2)}
+    .skills-note{margin-top:20px;padding:15px 17px;border:1px solid var(--line);border-radius:12px;color:var(--muted);font-size:12px}
+
+    /* Certifications & education */
+    .cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+    .cert-card{padding:22px;min-height:132px;position:relative;overflow:hidden}
+    .cert-card::after{content:"";position:absolute;width:105px;height:105px;right:-58px;bottom:-60px;border:1px solid rgba(104,225,242,.15);border-radius:50%;box-shadow:0 0 0 12px rgba(104,225,242,.025),0 0 0 25px rgba(104,225,242,.018)}
+    .cert-type{display:block;font:9px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--cyan);margin-bottom:12px}
+    .cert-card h3{font-size:16px;margin:0 0 7px;max-width:85%}
+    .cert-card p{font-size:11px;color:var(--muted);margin:0}
+    .cert-detail{margin-top:11px}
+    .cert-detail summary{font-size:11px;color:var(--cyan);cursor:pointer}
+    .cert-detail p{margin-top:8px}
+    .subsection-title{font:600 18px "Space Grotesk",sans-serif;margin:42px 0 15px}
+    .education-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}
+    .education-card{padding:27px}
+    .education-card h3{font-size:20px;margin:12px 0 11px}
+    .education-meta{display:flex;flex-wrap:wrap;gap:8px 15px;color:var(--muted);font-size:12px}
+    .school-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    .school-card{padding:21px}
+    .school-card h3{font-size:16px;margin:0 0 8px}
+    .school-card p{margin:0;color:var(--muted);font-size:12px}
+
+    /* Contact */
+    .contact-shell{display:grid;grid-template-columns:1fr .8fr;gap:28px;align-items:stretch}
+    .contact-main{padding:34px}
+    .contact-main h3{font-size:clamp(25px,3vw,37px);max-width:570px;margin:0 0 15px}
+    .contact-main>p{color:var(--muted);font-size:14px;max-width:62ch;margin:0 0 26px}
+    .contact-links{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .contact-link{display:flex;align-items:center;gap:11px;padding:14px;border:1px solid var(--line);border-radius:12px;background:rgba(5,12,22,.3);transition:border-color .2s,transform .2s}
+    .contact-link:hover{border-color:rgba(104,225,242,.5);transform:translateY(-2px)}
+    .contact-link svg{width:17px;height:17px;color:var(--cyan);flex:none}
+    .contact-link span{min-width:0;display:block}
+    .contact-link small{display:block;color:var(--muted-2);font:9px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em;margin-bottom:3px}
+    .contact-link b{display:block;overflow-wrap:anywhere;font-size:11px;font-weight:600;color:#dce7f4}
+    .contact-side{padding:30px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+    .contact-side::after{content:"";position:absolute;width:230px;height:230px;right:-80px;top:-80px;border-radius:50%;border:1px solid rgba(104,225,242,.15);box-shadow:0 0 0 22px rgba(104,225,242,.025),0 0 0 48px rgba(104,225,242,.018)}
+    .contact-side h3{font-size:22px;margin:0 0 12px;position:relative;z-index:1}
+    .contact-side p{font-size:12px;color:var(--muted);margin:0;position:relative;z-index:1}
+    .availability{position:relative;z-index:1;margin-top:35px;padding-top:20px;border-top:1px solid var(--line)}
+    .availability small{display:block;color:var(--muted-2);font:9px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+    .availability strong{font:600 17px "Space Grotesk",sans-serif;color:var(--cyan)}
+
+    /* Footer & reveal */
+    .footer{padding:27px 0 36px;border-top:1px solid var(--line)}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    .footer-name{font:600 14px "Space Grotesk",sans-serif}
+    .footer-sub{font-size:10px;color:var(--muted-2);margin-top:4px}
+    .footer-links{display:flex;align-items:center;gap:17px;color:var(--muted);font-size:11px}
+    .footer-links a:hover{color:var(--cyan)}
+    .back-top{font:10px "DM Mono",monospace;color:var(--cyan);text-transform:uppercase;letter-spacing:.08em}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .delay-1{transition-delay:.08s}.delay-2{transition-delay:.16s}.delay-3{transition-delay:.24s}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+    @media(max-width:1050px){
+      .nav-links{gap:0}.nav-links a{padding-inline:8px;font-size:11px}
+      .hero-grid{gap:38px}.hero-aside{min-height:400px}
+      .project-card.featured,.project-card.secondary{grid-column:span 6}
+      .contact-shell{grid-template-columns:1fr}
+    }
+    @media(max-width:850px){
+      :root{--nav-h:70px}
+      .menu-toggle{display:grid;place-items:center}
+      .nav-actions{margin-left:auto}
+      .nav-links{display:none;position:absolute;top:calc(var(--nav-h) + env(safe-area-inset-top,0px));left:0;right:0;flex-direction:column;align-items:stretch;padding:12px 24px 20px;background:rgba(9,13,22,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(20px)}
+      .nav-links.open{display:flex}
+      .nav-links a{padding:12px 13px;font-size:13px}
+      .hero{padding:74px 0 70px;min-height:auto}
+      .hero-grid{grid-template-columns:1fr;gap:34px}
+      .hero-aside{min-height:370px;grid-row:1}
+      .core-card{width:min(78%,350px)}
+      .chip-one{left:5%}.chip-two{right:5%}
+      .about-grid{grid-template-columns:1fr;gap:30px}
+      .project-card.featured,.project-card.secondary,.project-card{grid-column:span 6}
+      .section{padding:86px 0}
+      .section-head{align-items:flex-start;flex-direction:column;gap:12px}
+    }
+    @media(max-width:620px){
+      .wrap{width:min(var(--max),calc(100% - 34px))}
+      .nav-resume{display:none}
+      .brand{font-size:15px}
+      .hero{padding-top:48px}
+      .hero h1{font-size:clamp(43px,13vw,66px)}
+      .hero-copy{font-size:14px}
+      .hero-aside{min-height:310px}
+      .hero-orbit{width:300px}
+      .core-card{width:min(82%,320px);padding:18px}
+      .core-art{height:150px}
+      .shield-wrap{transform:scale(.82)}
+      .float-chip{font-size:9px;padding:9px 11px}
+      .chip-one{top:25px}.chip-two{bottom:35px}
+      .hero-foot{gap:13px;margin-top:30px}
+      .hero-foot div{font-size:10px}
+      .hero-actions .btn{flex:1 1 auto}
+      .social-row{gap:15px}
+      .section{padding:74px 0}
+      h2.section-title{font-size:36px}
+      .about-grid-cards{gap:9px}
+      .fact-card{padding:16px;min-height:125px}
+      .timeline{gap:13px}.timeline-item{grid-template-columns:30px minmax(0,1fr);gap:11px}
+      .timeline::before{left:14px}.timeline-node{width:30px;height:30px;border-radius:10px;font-size:9px}
+      .timeline-card{padding:20px 17px}.timeline-card h3{font-size:19px}
+      .experience-columns{grid-template-columns:1fr}
+      .project-grid{display:grid;grid-template-columns:1fr;gap:13px}
+      .project-card,.project-card.featured,.project-card.secondary{grid-column:1;min-height:0;padding:23px}
+      .project-card-top{margin-bottom:27px}
+      .project-card h3{font-size:24px}
+      .additional-project{align-items:flex-start;flex-direction:column;padding:22px}
+      .case-grid{grid-template-columns:1fr}.case-panel.full{grid-column:1}
+      .steps{grid-template-columns:1fr}
+      .lab-flow{grid-template-columns:1fr 1fr}
+      .skill-grid{grid-template-columns:1fr}.skill-card{padding:20px}
+      .cert-grid,.education-grid,.school-grid{grid-template-columns:1fr}
+      .education-card{padding:22px}
+      .contact-main,.contact-side{padding:23px}
+      .contact-links{grid-template-columns:1fr}
+      .footer-inner{align-items:flex-start;flex-direction:column}
+      .footer-links{flex-wrap:wrap}
+    }
+    @media(hover:none){.project-card:hover{transform:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Naveen Karthick S. home"><span class="brand-mark">NK</span><span>NAVEEN <em>K.</em></span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certifications">Credentials</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <!-- Add Naveen_Karthick_S_Resume.pdf to the repository root to enable this link. -->
+        <a class="btn nav-resume" data-resume-link href="Naveen_Karthick_S_Resume.pdf" download hidden>Resume <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links"><span aria-hidden="true">☰</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-content">
+          <div class="hero-kicker eyebrow"><span class="pill-dot"></span> CYBERSECURITY · SOC · VAPT</div>
+          <h1>Naveen Karthick <span>S.</span></h1>
+          <p class="hero-role">Cybersecurity Graduate / SOC Operations / VAPT / Network Security</p>
+          <p class="hero-copy">I am a Computer Science graduate specializing in Cybersecurity, with internship exposure to enterprise security environments and practical project experience in web/API security assessment, SIEM monitoring, Linux security automation and security event investigation.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore selected work <span aria-hidden="true">↘</span></a>
+            <a class="btn" data-resume-link href="Naveen_Karthick_S_Resume.pdf" download hidden>Download resume <span aria-hidden="true">↓</span></a>
+            <a class="btn" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="social-row" aria-label="Social links">
+            <a href="https://linkedin.com/in/naveen-karthi-6b3654268" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 4.5A1.5 1.5 0 1 1 4 7.5a1.5 1.5 0 0 1 0-3ZM3 10h2v11H3zM9 10h2v1.6c.7-1.1 1.8-1.8 3.3-1.8 3 0 4.7 1.8 4.7 5.2V21h-2v-5.6c0-2.2-.9-3.5-2.9-3.5-2 0-3.1 1.4-3.1 3.6V21H9z"/></svg> LinkedIn</a>
+            <a href="https://github.com/NaveenS2125" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg> GitHub</a>
+            <a href="mailto:nkarthick976@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Email</a>
+          </div>
+          <div class="hero-foot">
+            <div><span class="pill-dot"></span><span><b>Coimbatore</b> · Tamil Nadu, India</span></div>
+            <div><b>Open to</b> India &amp; UAE opportunities</div>
+          </div>
+        </div>
+        <div class="hero-aside" aria-label="Abstract cybersecurity visual">
+          <div class="hero-orbit"></div>
+          <div class="float-chip chip-one"><span>FOCUS AREA</span>Threat monitoring</div>
+          <div class="float-chip chip-two"><span>PROJECT WORK</span>Web · API · SIEM</div>
+          <div class="core-card">
+            <div class="core-top"><b>SECURITY / FIELD NOTES</b><span class="live-mark">PRACTICAL LEARNING</span></div>
+            <div class="core-art">
+              <div class="core-grid"></div>
+              <div class="shield-wrap">
+                <svg viewBox="0 0 100 116" fill="none" aria-hidden="true"><path d="M50 5 88 20v29c0 27-16 48-38 61C28 97 12 76 12 49V20L50 5Z" stroke="#76e4f1" stroke-width="1.5" fill="url(#shield-fill)"/><path d="M50 17 77 28v21c0 19-11 35-27 45-16-10-27-26-27-45V28l27-11Z" stroke="#829bff" stroke-opacity=".8" stroke-width="1"/><path d="m35 57 10 10 21-24" stroke="#8deaf0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="shield-fill" x1="13" y1="5" x2="88" y2="110"><stop stop-color="#69dce9" stop-opacity=".17"/><stop offset="1" stop-color="#718aff" stop-opacity=".04"/></linearGradient></defs></svg>
+              </div>
+            </div>
+            <div class="core-bottom">
+              <div class="core-stat"><small>SECURITY DOMAIN</small><strong>Blue Team · VAPT</strong></div>
+              <div class="core-stat"><small>LAB EXPERIENCE</small><strong>Linux · Windows · API</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head reveal"><div><p class="section-kicker">01 / PROFILE</p><h2 class="section-title">About me<span class="accent">.</span></h2></div><p class="section-desc">A cybersecurity graduate building practical capability across defensive security, application testing and network security.</p></div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>I am a B.Tech Computer Science and Engineering graduate specializing in Cybersecurity. My primary interests are defensive security, Security Operations Center (SOC) operations, vulnerability assessment and penetration testing.</p>
+            <p>I gained industry exposure through my cybersecurity internship at Missan IT Solutions in Sharjah, UAE, where I encountered enterprise IT and security environments involving firewall technologies, endpoint security, web application firewall monitoring and network security.</p>
+            <p>I have also developed practical cybersecurity projects involving web application and API penetration testing, SIEM monitoring, attack simulation, Linux security automation and security event investigation.</p>
+            <p>My objective is to begin my professional career in cybersecurity, strengthen my practical technical capabilities and contribute to a security team.</p>
+            <div class="about-callout">I value evidence-led security work: understand the system, test carefully, investigate the result and document what was actually observed.</div>
+          </div>
+          <div class="about-grid-cards">
+            <div class="surface fact-card reveal delay-1"><span class="fact-index">01 / EDUCATION</span><b>B.Tech CSE</b><span>Cybersecurity specialization</span></div>
+            <div class="surface fact-card reveal delay-2"><span class="fact-index">02 / EXPOSURE</span><b>UAE internship</b><span>Missan IT Solutions · Sharjah</span></div>
+            <div class="surface fact-card reveal delay-1"><span class="fact-index">03 / PROJECTS</span><b>Practical security labs</b><span>crAPI · Wazuh · SSH automation</span></div>
+            <div class="surface fact-card reveal delay-2"><span class="fact-index">04 / FOCUS</span><b>SOC &amp; VAPT</b><span>Blue Team and application security</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head reveal"><div><p class="section-kicker">02 / EXPERIENCE</p><h2 class="section-title">Where I have worked<span class="accent">.</span></h2></div><p class="section-desc">Cybersecurity internship exposure, additional web development experience and professional training are presented separately.</p></div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-node">01</div>
+            <div class="surface timeline-card">
+              <div class="timeline-top"><div><span class="pill"><span class="pill-dot"></span> Cybersecurity internship</span><h3>Cybersecurity Intern — Missan IT Solutions</h3><div class="timeline-place">Sharjah, United Arab Emirates</div></div><span class="timeline-date">SEP 2025 — DEC 2025</span></div>
+              <p class="timeline-intro">Worked in an IT and cybersecurity environment, gaining exposure to network security, endpoint protection, firewall technologies, web application firewall monitoring and cybersecurity product evaluation.</p>
+              <div class="experience-columns">
+                <div class="experience-sub"><h4>Practical activities &amp; support</h4><ul class="clean-list"><li>Assisted with firewall- and network-security-related activities under team guidance.</li><li>Reviewed BunkerWeb Web Application Firewall security logs.</li><li>Participated in the review/audit of Sangfor NGAF version 8.0.47.</li><li>Gained exposure to endpoint security monitoring workflows using Malwarebytes OneView EDR.</li><li>Participated in evaluating cybersecurity products against business requirements.</li><li>Supported basic troubleshooting and security-related activities.</li></ul></div>
+                <div class="experience-sub"><h4>Research &amp; introductory exposure</h4><ul class="clean-list"><li>Researched Identity and Access Management solutions, including CyberArk.</li><li>Studied Data Loss Prevention technologies.</li><li>Researched Email Security solutions.</li><li>Gained introductory exposure to Wazuh SIEM.</li><li>Studied FortiGate and FortiNAC technologies and their security use cases.</li></ul></div>
+              </div>
+              <p class="small" style="margin:16px 0 0">IAM, DLP and Email Security were research and evaluation topics. No implementation, administration or independent production ownership is claimed.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-node">02</div>
+            <div class="surface timeline-card">
+              <div class="timeline-top"><div><span class="pill">Additional experience · Web development</span><h3>Web Development Intern — DACX AI</h3><div class="timeline-place">Dubai, United Arab Emirates</div></div><span class="timeline-date">JUN 2025 — SEP 2025</span></div>
+              <p class="timeline-intro">Worked on WordPress-based web applications and gained exposure to real-world CRM and tourism platforms.</p>
+              <ul class="clean-list"><li>Developed and maintained WordPress-based web applications.</li><li>Performed manual testing to identify functional and user-interface issues.</li><li>Worked on CRM and tourism platforms.</li><li>Gained exposure to practical web application development and testing.</li></ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-node">03</div>
+            <div class="surface timeline-card training-card">
+              <div class="timeline-top"><div><span class="pill training-label">Professional training</span><h3>Cybersecurity Training &amp; Practical Development</h3><div class="timeline-place">Skillogic Pvt. Limited · Coimbatore, Tamil Nadu</div></div><span class="timeline-date">2026 — PRESENT</span></div>
+              <p class="timeline-intro">Structured cybersecurity training and practical lab-based learning covering vulnerability assessment, web application security, defensive security and security monitoring.</p>
+              <ul class="clean-list"><li>Practical cybersecurity project development.</li><li>Web application penetration testing and Burp Suite-based assessment.</li><li>Wazuh SIEM lab development.</li><li>CEH v13 preparation.</li></ul>
+              <p class="small" style="margin:14px 0 0">Presented as professional training, not as a confirmed formal employment position.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head reveal"><div><p class="section-kicker">03 / SELECTED WORK</p><h2 class="section-title">Projects &amp; case studies<span class="accent">.</span></h2></div><p class="section-desc">Practical project work across web/API security, security monitoring and Linux security automation.</p></div>
+        <div class="project-grid">
+          <article class="surface project-card featured reveal" data-tilt>
+            <div class="project-glow"></div><div class="project-card-top"><span class="project-number">PROJECT / 01</span><span class="project-domain">WEB + API SECURITY</span></div>
+            <h3>Web Application &amp; API Security Assessment</h3>
+            <p>Manual security assessment of the intentionally vulnerable OWASP crAPI v1.1.6 application, investigating authentication, authorization, JWT-related and other application security weaknesses.</p>
+            <div class="project-metric"><strong>10</strong><span>documented<br>findings</span></div>
+            <div class="tag-list"><span>Burp Suite Community</span><span>JWT Editor</span><span>Docker</span><span>OWASP Top 10</span></div>
+            <div class="project-actions"><a class="btn btn-primary" href="#case-crapi">Read case study ↗</a><a class="btn" href="https://github.com/NaveenS2125/crAPI-Web-API-Pentest-Burpsuite" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </article>
+          <article class="surface project-card secondary reveal delay-1" data-tilt>
+            <div class="project-glow"></div><div class="project-card-top"><span class="project-number">PROJECT / 02</span><span class="project-domain">SOC / BLUE TEAM</span></div>
+            <h3>Security Monitoring &amp; Attack Investigation</h3>
+            <p>A personal multi-endpoint lab to practise security monitoring, attack simulation, event collection and investigation using Wazuh SIEM and Suricata.</p>
+            <div class="project-metric"><strong>07</strong><span>lab scenarios<br>investigated</span></div>
+            <div class="tag-list"><span>Wazuh SIEM</span><span>Suricata IDS</span><span>Auditd</span><span>Windows Events</span></div>
+            <div class="project-actions"><a class="btn btn-primary" href="#case-wazuh">Read case study ↗</a><a class="btn" href="https://drive.google.com/file/d/1LdO3DfNz1NM7Ym0Mxwx8ecTauB8yOy5d/view?usp=sharing" target="_blank" rel="noopener noreferrer">Project report ↗</a></div>
+          </article>
+          <article class="surface project-card reveal" data-tilt>
+            <div class="project-glow"></div><div class="project-card-top"><span class="project-number">PROJECT / 03</span><span class="project-domain">LINUX SECURITY</span></div>
+            <h3>SSH Brute-Force Detection &amp; Prevention</h3>
+            <p>Bash-based monitoring of SSH authentication logs to identify repeated failed login activity and block suspicious source IP addresses using cron and iptables.</p>
+            <div class="tag-list"><span>Bash</span><span>Cron</span><span>iptables</span><span>Kali Linux</span><span>SSH</span></div>
+            <div class="project-actions"><a class="btn btn-primary" href="#case-ssh">Read case study ↗</a></div>
+          </article>
+          <article class="surface project-card reveal delay-1" data-tilt>
+            <div class="project-glow"></div><div class="project-card-top"><span class="project-number">PROJECT / 04</span><span class="project-domain">ACCESS CONTROL</span></div>
+            <h3>Location-Based Dynamic Access Control</h3>
+            <p>A system designed to control access to resources based on the user's real-time location, with access restrictions for authorized geographic boundaries.</p>
+            <div class="tag-list"><span>Location-aware access</span><span>Authentication policies</span></div>
+            <div class="project-actions"><a class="btn btn-primary" href="#case-access-control">Project overview ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="case" aria-live="polite"><div class="wrap" id="case-body"></div></section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal"><div><p class="section-kicker">04 / TOOLKIT</p><h2 class="section-title">Technical toolkit<span class="accent">.</span></h2></div><p class="section-desc">Skills are grouped by area and labelled by the level of practical exposure represented in the current portfolio.</p></div>
+        <div class="skill-legend"><span class="legend-item"><i class="legend-dot"></i> Used in projects</span><span class="legend-item"><i class="legend-dot practised"></i> Hands-on / practised</span><span class="legend-item"><i class="legend-dot familiar"></i> Familiar / fundamentals</span></div>
+        <div class="skill-grid" id="skill-grid"></div>
+        <div class="skills-note">Enterprise products encountered during internship exposure are not represented as independently deployed. Familiarity labels indicate introductory knowledge rather than advanced proficiency.</div>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="wrap">
+        <div class="section-head reveal"><div><p class="section-kicker">05 / LEARNING</p><h2 class="section-title">Credentials &amp; learning<span class="accent">.</span></h2></div><p class="section-desc">Completed credentials, additional learning and ongoing examination preparation are kept in separate groups.</p></div>
+        <h3 class="subsection-title" style="margin-top:0">Completed credentials</h3>
+        <div class="cert-grid">
+          <article class="surface cert-card reveal"><span class="cert-type">NASSCOM · Gold category</span><h3>Cyber Security Professional</h3><p>FutureSkills Prime · Score 72% · Issued 9 September 2026</p><details class="cert-detail"><summary>Credential details</summary><p>Certificate ID: FSP/2026/9/10378893</p></details></article>
+          <article class="surface cert-card reveal delay-1"><span class="cert-type">Fortinet</span><h3>NSE 1</h3><p>Cybersecurity and Cloud Fundamentals 1</p></article>
+          <article class="surface cert-card reveal"><span class="cert-type">Fortinet</span><h3>NSE 2</h3><p>Introduction to Next Generation Firewall 1</p></article>
+          <article class="surface cert-card reveal delay-1"><span class="cert-type">Infoziant</span><h3>Cybersecurity Bug Bounty Mastery</h3><p>Score 91%</p><details class="cert-detail"><summary>Credential details</summary><p>Certificate ID: ICL-CS-26-022</p></details></article>
+        </div>
+        <h3 class="subsection-title">Job simulations &amp; additional training</h3>
+        <div class="cert-grid">
+          <article class="surface cert-card"><span class="cert-type">Forage · Mastercard</span><h3>Cybersecurity Job Simulation</h3><p>Job simulation experience</p></article>
+          <article class="surface cert-card"><span class="cert-type">Forage · Tata</span><h3>Cybersecurity Analyst Job Simulation</h3><p>Job simulation experience</p></article>
+          <article class="surface cert-card"><span class="cert-type">Udemy</span><h3>Ethical Hacking</h3><p>Additional technical learning</p></article>
+          <article class="surface cert-card"><span class="cert-type">TryHackMe</span><h3>Defensive Security Intro</h3><p>Defensive security learning path</p></article>
+          <article class="surface cert-card"><span class="cert-type">Additional learning</span><h3>GoldenEye training</h3><p>Security training</p></article>
+        </div>
+        <h3 class="subsection-title">Currently preparing</h3>
+        <article class="surface cert-card" style="max-width:620px"><span class="cert-type" style="color:var(--amber)">Examination pending</span><h3>EC-Council Certified Ethical Hacker (CEH) v13</h3><p>Currently preparing for the CEH v13 examination. Certification has not yet been earned.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="wrap">
+        <div class="section-head reveal"><div><p class="section-kicker">06 / BACKGROUND</p><h2 class="section-title">Education<span class="accent">.</span></h2></div><p class="section-desc">Academic background in cybersecurity, with an international semester exchange and CBSE schooling.</p></div>
+        <div class="education-grid">
+          <article class="surface education-card reveal"><span class="pill">Undergraduate degree</span><h3>B.Tech — Computer Science &amp; Engineering (Cybersecurity)</h3><div class="education-meta"><span>Kalasalingam Academy of Research and Education (KARE)</span><span>Virudhunagar, Tamil Nadu</span><span>2022–2026</span></div></article>
+          <article class="surface education-card reveal delay-1"><span class="pill">International academic exposure</span><h3>Semester Exchange Program</h3><p class="muted" style="font-size:13px;margin:0 0 12px">Information and Communication Technology in Business</p><div class="education-meta"><span>Pacific Link College</span><span>Ras-Al-Khaimah, UAE</span><span>2024–2025</span></div></article>
+        </div>
+        <h3 class="subsection-title">School education</h3>
+        <div class="school-grid">
+          <article class="surface school-card"><span class="cert-type">CBSE · Class XII</span><h3>Computer Science Group</h3><p>Amrita Vidyalayam, Ramanathapuram · 75%</p></article>
+          <article class="surface school-card"><span class="cert-type">CBSE · Class X</span><h3>Secondary education</h3><p>Amrita Vidyalayam, Ramanathapuram · 75%</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="github">
+      <div class="wrap">
+        <div class="surface" style="padding:clamp(25px,5vw,48px);display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;overflow:hidden;position:relative">
+          <div style="position:relative;z-index:1"><p class="section-kicker">07 / OPEN WORK</p><h2 class="section-title" style="font-size:clamp(30px,4vw,45px);margin-bottom:13px">Explore my security work<span class="accent">.</span></h2><p class="muted" style="font-size:13px;max-width:65ch;margin:0">My GitHub profile includes cybersecurity project work and technical documentation focused on web/API security testing and security monitoring.</p></div>
+          <div class="project-actions" style="position:relative;z-index:1"><a class="btn btn-primary" href="https://github.com/NaveenS2125" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a><a class="btn" href="https://github.com/NaveenS2125/crAPI-Web-API-Pentest-Burpsuite" target="_blank" rel="noopener noreferrer">crAPI repository ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="section-head reveal"><div><p class="section-kicker">08 / CONTACT</p><h2 class="section-title">Let's connect<span class="accent">.</span></h2></div><p class="section-desc">Open to entry-level opportunities and professional conversations in cybersecurity.</p></div>
+        <div class="contact-shell">
+          <div class="surface contact-main reveal"><h3>Have a role or project in mind?</h3><p>I am actively seeking entry-level opportunities in SOC operations, cybersecurity analysis, network security and VAPT. I am open to opportunities in India and the UAE, including relocation.</p>
+            <div class="contact-links">
+              <a class="contact-link" href="mailto:nkarthick976@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Email</small><b>nkarthick976@gmail.com</b></span></a>
+              <a class="contact-link" href="https://linkedin.com/in/naveen-karthi-6b3654268" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 4.5A1.5 1.5 0 1 1 4 7.5a1.5 1.5 0 0 1 0-3ZM3 10h2v11H3zM9 10h2v1.6c.7-1.1 1.8-1.8 3.3-1.8 3 0 4.7 1.8 4.7 5.2V21h-2v-5.6c0-2.2-.9-3.5-2.9-3.5-2 0-3.1 1.4-3.1 3.6V21H9z"/></svg><span><small>LinkedIn</small><b>naveen-karthi-6b3654268</b></span></a>
+              <a class="contact-link" href="https://github.com/NaveenS2125" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><span><small>GitHub</small><b>NaveenS2125</b></span></a>
+              <div class="contact-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Location</small><b>Coimbatore, Tamil Nadu, India</b></span></div>
+            </div>
+          </div>
+          <aside class="surface contact-side reveal delay-1"><div><p class="section-kicker">AVAILABILITY</p><h3>Ready for the next opportunity.</h3><p>Interested in SOC, security analysis, network security and VAPT roles.</p></div><div class="availability"><small>Open to opportunities in</small><strong>India &amp; United Arab Emirates</strong></div></aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><div><div class="footer-name">Naveen Karthick S.</div><div class="footer-sub">Cybersecurity · SOC · VAPT · Network Security</div></div><div class="footer-links"><a href="https://github.com/NaveenS2125" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://linkedin.com/in/naveen-karthi-6b3654268" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:nkarthick976@gmail.com">Email</a><span>© <span id="year"></span></span></div><a class="back-top" href="#home">Back to top ↑</a></div></footer>
+
+  <script>
+    const $ = (selector, root = document) => root.querySelector(selector);
+    const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+    $('#year').textContent = new Date().getFullYear();
+
+    // Show resume links only when the actual PDF has been added to the site root.
+    // Add a privacy-reviewed PDF named Naveen_Karthick_S_Resume.pdf before publishing it.
+    const resumePath = 'Naveen_Karthick_S_Resume.pdf';
+    fetch(resumePath, { method: 'HEAD', cache: 'no-store' })
+      .then(response => {
+        if (response.ok) {
+          $$('[data-resume-link]').forEach(link => {
+            link.href = resumePath;
+            link.hidden = false;
+          });
+        }
+      })
+      .catch(() => { /* Keep resume links hidden when the PDF is not present. */ });
+
+    // Mobile navigation
+    const menuButton = $('#menu-toggle');
+    const navLinks = $('#nav-links');
+    function closeMenu(){navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation menu');menuButton.querySelector('span').textContent='☰';}
+    menuButton.addEventListener('click',()=>{
+      const isOpen = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded',String(isOpen));
+      menuButton.setAttribute('aria-label',isOpen?'Close navigation menu':'Open navigation menu');
+      menuButton.querySelector('span').textContent = isOpen ? '×' : '☰';
+    });
+    navLinks.addEventListener('click',event=>{if(event.target.closest('a'))closeMenu();});
+    document.addEventListener('keydown',event=>{if(event.key==='Escape'&&navLinks.classList.contains('open')){closeMenu();menuButton.focus();}});
+
+    // Reveal animations, disabled gracefully for reduced-motion and older browsers.
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!reduceMotion && 'IntersectionObserver' in window){
+      const revealObserver = new IntersectionObserver(entries=>entries.forEach(entry=>{
+        if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}
+      }),{threshold:.12});
+      $$('.reveal').forEach(element=>revealObserver.observe(element));
+    } else { $$('.reveal').forEach(element=>element.classList.add('visible')); }
+
+    // Active navigation indicator.
+    const navTargets = ['about','experience','projects','skills','certifications','education','contact']
+      .map(id=>document.getElementById(id)).filter(Boolean);
+    if('IntersectionObserver' in window){
+      const activeObserver = new IntersectionObserver(entries=>entries.forEach(entry=>{
+        if(entry.isIntersecting && !document.body.classList.contains('case')){
+          $$('.nav-links a').forEach(link=>link.classList.toggle('active',link.getAttribute('href')===`#${entry.target.id}`));
+        }
+      }),{rootMargin:'-35% 0px -55% 0px'});
+      navTargets.forEach(section=>activeObserver.observe(section));
+    }
+
+    // Small pointer-driven light and tilt on project cards (desktop pointer only).
+    if(window.matchMedia('(hover:hover) and (pointer:fine)').matches && !reduceMotion){
+      $$('[data-tilt]').forEach(card=>{
+        card.addEventListener('pointermove',event=>{
+          const rect=card.getBoundingClientRect();
+          const x=(event.clientX-rect.left)/rect.width;
+          const y=(event.clientY-rect.top)/rect.height;
+          card.style.setProperty('--mx',`${x*100}%`);
+          card.style.setProperty('--my',`${y*100}%`);
+          card.style.transform=`perspective(1000px) rotateX(${(0.5-y)*2.2}deg) rotateY(${(x-0.5)*2.6}deg) translateY(-2px)`;
+        });
+        card.addEventListener('pointerleave',()=>{card.style.transform='';});
+      });
+    }
+
+    // Skill inventory and exposure labels.
+    const skillGroups = [
+      ['SOC / Blue Team',[
+        ['Wazuh SIEM','used'],['Suricata IDS','used'],['Linux Auditd','used'],['Windows Event Logs','used'],['File Integrity Monitoring','used'],['Security event investigation','used'],['Bash-based monitoring','used'],['Cron automation','used'],['iptables','used'],['SOC monitoring','familiar'],['SIEM fundamentals','familiar'],['EDR fundamentals','familiar'],['Incident response fundamentals','familiar'],['Splunk','familiar']]],
+      ['Vulnerability Assessment / VAPT',[
+        ['Burp Suite Community Edition','used'],['Burp Proxy','used'],['Burp Repeater','used'],['Burp Intruder','used'],['JWT Editor','used'],['Web application security','practised'],['API security testing','practised'],['Reconnaissance','practised'],['Nmap','practised'],['Nessus','familiar'],['OWASP ZAP','familiar'],['OpenVAS','familiar'],['Metasploit','familiar'],['OWASP Top 10','familiar']]],
+      ['Network Security',[
+        ['TCP/IP','familiar'],['DNS','familiar'],['HTTP / HTTPS','familiar'],['Firewall fundamentals','familiar'],['Wireshark','practised'],['Network traffic analysis','familiar'],['Network security fundamentals','familiar']]],
+      ['Operating Systems & Lab Environments',[
+        ['Kali Linux','used'],['Ubuntu Linux','used'],['Windows 10 / 11','used'],['WSL2','used'],['Docker','used']]],
+      ['Enterprise Security Technologies',[
+        ['Malwarebytes OneView EDR','familiar'],['BunkerWeb WAF','practised'],['Sangfor NGAF 8.0.47','familiar'],['FortiGate','familiar'],['FortiNAC','familiar'],['CyberArk IAM · research','familiar'],['DLP concepts','familiar'],['Email Security concepts','familiar']]],
+      ['Additional Technical Skills',[
+        ['Python','familiar'],['HTML','familiar'],['CSS','familiar'],['React','familiar'],['Tailwind CSS','familiar'],['WordPress','practised'],['SQL','familiar'],['ERPNext · HRMS','familiar'],['MS Office','familiar']]],
+      ['Security Fundamentals',[
+        ['OSINT','familiar'],['Cryptography fundamentals','familiar'],['Identity and Access Management','familiar'],['Data Loss Prevention','familiar'],['Security assessment fundamentals','familiar']]]
+    ];
+    const skillLabels = {used:'Project',practised:'Practised',familiar:'Familiar'};
+    $('#skill-grid').innerHTML = skillGroups.map(([title,items])=>`
+      <article class="surface skill-card reveal"><h3>${title}</h3><div class="skill-tags">${items.map(([name,level])=>`<span class="skill-tag ${level}">${name}<small>${skillLabels[level]}</small></span>`).join('')}</div></article>
+    `).join('');
+    // Newly rendered skill cards also receive reveal state.
+    if(!reduceMotion && 'IntersectionObserver' in window){
+      const skillObserver = new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');skillObserver.unobserve(entry.target);}}),{threshold:.12});
+      $$('#skill-grid .reveal').forEach(element=>skillObserver.observe(element));
+    } else { $$('#skill-grid .reveal').forEach(element=>element.classList.add('visible')); }
+
+    // Project case-study content. All wording is based on the supplied portfolio source.
+    const caseStudies = {
+      crapi:{
+        domain:'WEB APPLICATION SECURITY / API SECURITY / VAPT',
+        title:'Web Application & API Security Assessment Using Burp Suite',
+        description:'Conducted a practical web application and API security assessment of the intentionally vulnerable OWASP crAPI v1.1.6 application to investigate authentication, authorization, JWT-related and other application security weaknesses.',
+        environment:['OWASP crAPI v1.1.6 · intentionally vulnerable training application','Windows 11 · WSL2 · Docker · Git','Kali Linux'],
+        tools:['Burp Suite Community Edition','Burp Proxy','Burp Repeater','Burp Intruder','JWT Editor','Docker','Git'],
+        objectives:['Understand web application security testing.','Analyze HTTP requests and responses.','Investigate API endpoints.','Assess authentication and authorization mechanisms.','Examine JWT-related security issues.','Identify security weaknesses through manual testing.','Document technical findings and remediation recommendations.'],
+        steps:['Application reconnaissance: understand the target application, its functionality and available endpoints.','HTTP traffic analysis: capture and examine requests and responses with Burp Proxy.','API endpoint testing: inspect endpoints and analyze request and response behaviour.','Authentication testing: investigate authentication-related weaknesses.','Authorization testing: assess whether access controls are properly enforced.','JWT security testing: examine JWT handling and related authentication behaviour.','Input validation testing: investigate how inputs are processed and validated.','Verification and reporting: manually validate findings, collect evidence and prepare technical documentation.'],
+        resultTitle:'10 documented findings',
+        resultText:'The assessment findings were documented with supporting technical evidence. The project references OWASP Top 10:2025 and OWASP API Security Top 10:2023.',
+        note:'Burp Suite Community Edition was used. Burp Suite Professional and Burp Scanner were not used. The final report page count and severity distribution are not displayed here until checked against the final PDF.',
+        learn:['Hands-on practice testing authentication, authorization and JWT handling in APIs.','Analysing HTTP requests and responses during manual testing.','Documenting findings with evidence and framework references.'],
+        github:'https://github.com/NaveenS2125/crAPI-Web-API-Pentest-Burpsuite'
+      },
+      wazuh:{
+        domain:'SOC / BLUE TEAM / SECURITY MONITORING / THREAT DETECTION',
+        title:'Security Monitoring and Attack Investigation Using Wazuh SIEM',
+        description:'Developed a multi-endpoint cybersecurity lab to practise security monitoring, attack simulation, event collection and security event investigation using Wazuh SIEM and Suricata. This is a personal / home cybersecurity lab, not an enterprise deployment.',
+        environment:['Personal / home cybersecurity lab','Kali Linux · Ubuntu Linux · Windows 10','Wazuh SIEM · Ubuntu gateway · iptables firewall · Linux Auditd'],
+        tools:['Wazuh SIEM','Suricata IDS','Linux Auditd','Windows Event Logs','iptables','Kali Linux','Ubuntu Linux','Windows 10','Macchanger'],
+        scenarios:[
+          '<b>SSH brute-force monitoring:</b> simulated repeated SSH login attempts and examined the associated security events.',
+          '<b>Unauthorized user creation:</b> created a controlled scenario and investigated the resulting Linux security logs.',
+          '<b>Linux File Integrity Monitoring:</b> used Wazuh FIM to monitor changes to selected files.',
+          '<b>Windows failed logon monitoring:</b> generated failed Windows login events and examined the collected events.',
+          '<b>Windows Security Configuration Assessment:</b> reviewed assessment results.',
+          '<b>Network port-scan detection:</b> created a custom Suricata port-scan rule, validated with Suricata logtest and event replay.',
+          '<b>MAC filtering and MAC address change investigation:</b> used Macchanger in a controlled lab, recorded command/interface evidence with Linux audit logging, and reviewed Ubuntu gateway-side logs.'
+        ],
+        caveat:'The MAC address investigation combined endpoint command/interface evidence with gateway-side network logs to examine MAC filtering and bypass behaviour. It does not rely on Wazuh alone to detect spoofing.',
+        learn:['Centralized security event monitoring.','Linux and Windows log investigation.','File Integrity Monitoring.','Security event analysis.','Custom Suricata rule creation.','Network-side evidence correlation.','Basic incident investigation methodology.'],
+        report:'https://drive.google.com/file/d/1LdO3DfNz1NM7Ym0Mxwx8ecTauB8yOy5d/view?usp=sharing',
+        labNote:'The diagram below is a high-level component map based on the supplied description, not a verified network topology or exact sensor-placement diagram.'
+      },
+      ssh:{
+        domain:'BLUE TEAM / LINUX SECURITY / SECURITY AUTOMATION',
+        title:'SSH Brute-Force Detection and Prevention Automation',
+        description:'Developed a Linux security monitoring and prevention mechanism using Bash scripting to monitor SSH authentication attempts, identify repeated failed login activity and automatically block suspicious source IP addresses.',
+        environment:['SSH-enabled Linux target','Kali Linux used to generate controlled authentication failures'],
+        tools:['Bash scripting','Linux authentication logs','Cron jobs','iptables','Kali Linux','SSH'],
+        objectives:['Understand SSH brute-force attacks.','Monitor SSH authentication attempts.','Identify suspicious failed-login patterns.','Automate repeated log monitoring.','Block suspicious IP addresses through iptables.'],
+        steps:['Configure an SSH-enabled Linux target.','Generate controlled SSH authentication failures using Kali Linux.','Use Bash scripting to monitor authentication log entries.','Identify suspicious source IPs based on repeated failed login attempts.','Use cron jobs to automate script execution.','Use iptables to block suspicious IP addresses.','Validate that suspicious source IP addresses are blocked.'],
+        learn:['Linux authentication log analysis.','Bash scripting.','SSH security.','Automated monitoring.','Basic firewall-based response.','Cron scheduling.'],
+        note:'The supplied project description does not specify the target Linux distribution/version, exact detection threshold, script filenames or a public source repository. Those details are intentionally not invented.'
+      },
+      'access-control':{
+        domain:'ADDITIONAL SECURITY PROJECT / ACCESS CONTROL',
+        title:'Location-Based Dynamic Access Control System',
+        description:'Designed and developed a system to control access to resources based on the user’s real-time location.',
+        objectives:['Implement access restrictions so sensitive information is available only within authorized geographic boundaries.','Apply location-aware authentication and access-control policies.'],
+        note:'The current project source does not specify the implementation stack, repository or evidence. The case study therefore documents only the confirmed project scope.'
+      }
+    };
+
+    const toList = items => `<ul class="case-list">${items.map(item=>`<li>${item}</li>`).join('')}</ul>`;
+    const toTags = items => `<div class="case-tags">${items.map(item=>`<span>${item}</span>`).join('')}</div>`;
+    const panel = (title,content,full=false)=>content?`<section class="surface case-panel${full?' full':''}"><h3>${title}</h3>${content}</section>`:'';
+    const labFlow = `<div class="lab-flow"><div class="lab-node"><b>Kali Linux</b><span>Controlled testing / attack simulation</span></div><div class="lab-node"><b>Ubuntu environment</b><span>Linux endpoint / gateway context</span></div><div class="lab-node"><b>Windows 10</b><span>Windows event monitoring</span></div><div class="lab-node"><b>Wazuh + Suricata</b><span>Security event collection / network IDS</span></div></div>`;
+
+    function renderCase(){
+      const raw = location.hash.slice(1);
+      const id = raw.startsWith('case-') ? raw.slice(5) : '';
+      const item = caseStudies[id];
+      const caseSection = $('#case');
+      if(!item){document.body.classList.remove('case');caseSection.style.display='none';document.title='Naveen Karthick S. — Cybersecurity Portfolio';return;}
+      document.body.classList.add('case');
+      caseSection.style.display='block';
+      document.title = `${item.title} | Naveen Karthick S.`;
+      const links = [item.github?`<a class="btn btn-primary" href="${item.github}" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a>`:'',item.report?`<a class="btn btn-primary" href="${item.report}" target="_blank" rel="noopener noreferrer">View project report ↗</a>`:''].filter(Boolean).join('');
+      const objectives = item.objectives ? panel('Objectives',toList(item.objectives),true) : '';
+      const methodology = item.steps ? panel('Methodology',`<ol class="steps">${item.steps.map(step=>`<li>${step}</li>`).join('')}</ol>`,true) : '';
+      const scenarios = item.scenarios ? panel('Confirmed lab scenarios',toList(item.scenarios),true) : '';
+      const result = item.resultTitle ? panel('Assessment summary',`<div class="result-box"><strong>${item.resultTitle}</strong><span>${item.resultText}</span></div>${item.note?`<div class="case-caveat">${item.note}</div>`:''}`,true) : '';
+      const learn = item.learn ? panel('What I learned',toList(item.learn),true) : '';
+      const environment = item.environment ? panel('Environment',toList(item.environment)) : '';
+      const tools = item.tools ? panel('Tools & technologies',toTags(item.tools)) : '';
+      const reportInfo = item.report ? panel('Project documentation',`<p class="muted">The project report is available through the linked Google Drive document. Verify that sharing is set to “Anyone with the link” before distributing the portfolio.</p><a class="btn" href="${item.report}" target="_blank" rel="noopener noreferrer">Open report ↗</a>`) : '';
+      const lab = item.labNote ? panel('Lab components',`${labFlow}<div class="case-caveat">${item.labNote}</div>`,true) : '';
+      const caveat = item.caveat ? panel('Technical accuracy note',`<div class="case-caveat" style="margin:0">${item.caveat}</div>`,true) : '';
+      const note = item.note && !item.resultTitle ? panel('Scope note',`<div class="case-caveat" style="margin:0">${item.note}</div>`,true) : '';
+      $('#case-body').innerHTML = `
+        <a class="case-back" href="#projects">← Back to selected work</a>
+        <div class="case-hero"><p class="section-kicker">${item.domain}</p><h1>${item.title}</h1><p>${item.description}</p>${links?`<div class="case-links">${links}</div>`:''}</div>
+        <div class="case-grid">${environment}${tools}${objectives}${methodology}${scenarios}${result}${lab}${caveat}${learn}${reportInfo}${note}</div>`;
+      window.scrollTo({top:0,behavior:reduceMotion?'auto':'smooth'});
+    }
+    window.addEventListener('hashchange',renderCase);
+    renderCase();
+
+    // IMPORTANT: Paste the complete original `const RESUME="..."` data block here unchanged if retaining it.
+    // The original base64 data was not included in full in the messages used to rebuild this file.
+    // A static Vercel deployment should preferably serve the PDF as /Naveen_Karthick_S_Resume.pdf.
+  </script>
+</body>
+</html>
