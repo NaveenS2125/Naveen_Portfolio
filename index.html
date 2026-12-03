@@ -910,8 +910,8 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand brand-wordmark" href="#home" aria-label="Naveen Karthick S. home">
-        <span class="brand-copy"><strong>NAVEEN <em>K.</em></strong><small>CYBERSECURITY PORTFOLIO</small></span>
+      <a class="brand brand-wordmark" href="#home" aria-label="Naveen Karthick S home">
+        <span class="brand-copy"><strong>Naveen Karthick<em>S</em></strong><small>CYBERSECURITY PORTFOLIO</small></span>
       </a>
       <nav aria-label="Main navigation">
         <ul class="nav-links" id="nav-links">
@@ -937,7 +937,7 @@
       <div class="wrap hero-grid">
         <div class="hero-content">
           <div class="hero-kicker eyebrow"><span class="pill-dot"></span> CYBERSECURITY · SOC · VAPT</div>
-          <h1 class="hero-name">Naveen Karthick <span>S.</span></h1>
+          <h1 class="hero-name">Naveen Karthick <span>S</span></h1>
           <p class="hero-role">Cybersecurity Graduate <span aria-hidden="true">/</span> SOC Operations <span aria-hidden="true">/</span> VAPT <span aria-hidden="true">/</span> Network Security</p>
           <p class="hero-copy">I am a Computer Science graduate specializing in Cybersecurity, with internship exposure to enterprise security environments and practical project experience in web/API security assessment, SIEM monitoring, Linux security automation and security event investigation.</p>
           <div class="hero-actions">
@@ -993,7 +993,7 @@
             <div class="portrait-frame" id="portrait-frame">
               <div class="portrait-placeholder" aria-hidden="true"><span>NK</span><small>PROFILE IMAGE</small></div>
             </div>
-            <div class="portrait-meta"><span class="portrait-live-dot"></span><span> NAVEEN KARTHICK S.</span><b>PROFILE</b></div>
+            <div class="portrait-meta"><span class="portrait-live-dot"></span><span> NAVEEN KARTHICK S </span><b>PROFILE</b></div>
           </div>
           <div class="scene-label scene-label-top"><span>01 / DEFENSIVE SECURITY</span><strong>Monitor · Investigate</strong></div>
           <div class="scene-label scene-label-bottom"><span>02 / APPLICATION SECURITY</span><strong>Assess · Document</strong></div>
@@ -1206,7 +1206,7 @@
     </section>
   </main>
 
-  <footer class="footer"><div class="wrap footer-inner"><div><div class="footer-name">Naveen Karthick S.</div><div class="footer-sub">Cybersecurity · SOC · VAPT · Network Security</div></div><div class="footer-links"><a href="https://github.com/NaveenS2125" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://linkedin.com/in/naveen-karthi-6b3654268" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:nkarthick976@gmail.com">Email</a><span>© <span id="year"></span></span></div><a class="back-top" href="#home">Back to top ↑</a></div></footer>
+  <footer class="footer"><div class="wrap footer-inner"><div><div class="footer-name">Naveen Karthick S</div><div class="footer-sub">Cybersecurity · SOC · VAPT · Network Security</div></div><div class="footer-links"><a href="https://github.com/NaveenS2125" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://linkedin.com/in/naveen-karthi-6b3654268" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:nkarthick976@gmail.com">Email</a><span>© <span id="year"></span></span></div><a class="back-top" href="#home">Back to top ↑</a></div></footer>
 
   <script>
     const $ = (selector, root = document) => root.querySelector(selector);
@@ -1215,7 +1215,7 @@
 
     // Keep the hero name visually intact at every breakpoint; the suffix is inline by design.
     const heroName = $('.hero-name');
-    if (heroName) heroName.setAttribute('aria-label', 'Naveen Karthick S.');
+    if (heroName) heroName.setAttribute('aria-label', 'Naveen Karthick S');
 
     // Slim reading-progress indicator for a more deliberate browsing experience.
     const progressBar = $('#reading-progress');
@@ -1268,7 +1268,7 @@
         if (!portrait || !portrait.src.startsWith('data:image/')) throw new Error('Embedded portrait not found');
         const image = new Image();
         image.className = 'portrait-photo';
-        image.alt = 'Portrait of Naveen Karthick S.';
+        image.alt = 'Portrait of Naveen Karthick S';
         image.decoding = 'async';
         image.src = portrait.src;
         image.addEventListener('load', () => { frame.replaceChildren(image); frame.classList.add('portrait-loaded'); }, { once:true });
@@ -1450,10 +1450,10 @@
       const id = raw.startsWith('case-') ? raw.slice(5) : '';
       const item = caseStudies[id];
       const caseSection = $('#case');
-      if(!item){document.body.classList.remove('case');caseSection.style.display='none';document.title='Naveen Karthick S. — Cybersecurity Portfolio';return;}
+      if(!item){document.body.classList.remove('case');caseSection.style.display='none';document.title='Naveen Karthick S — Cybersecurity Portfolio';return;}
       document.body.classList.add('case');
       caseSection.style.display='block';
-      document.title = `${item.title} | Naveen Karthick S.`;
+      document.title = `${item.title} | Naveen Karthick S`;
       const links = [item.github?`<a class="btn btn-primary" href="${item.github}" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a>`:'',item.report?`<a class="btn btn-primary" href="${item.report}" target="_blank" rel="noopener noreferrer">View project report ↗</a>`:''].filter(Boolean).join('');
       const objectives = item.objectives ? panel('Objectives',toList(item.objectives),true) : '';
       const methodology = item.steps ? panel('Methodology',`<ol class="steps">${item.steps.map(step=>`<li>${step}</li>`).join('')}</ol>`,true) : '';
